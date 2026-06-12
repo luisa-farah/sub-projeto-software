@@ -1,0 +1,1 @@
+"""Avaliacoes API package."""
